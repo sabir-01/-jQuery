@@ -16,18 +16,18 @@
   </div>
   
   <script src="jquery.min.js"></script>
-  <script>
+  <script type="text/javascript">
     //inserting content with jQuery
    $(document).ready(function(){
-    $("#content").append("<p>This is just loaded page</p>");
+    $("#content").append("<p>This is just loaded page with jQuery.</p>");
    });
 
 
    //inserting content without jQuery
-   window.addEventListener("DomContentLoaded", function(evt){
+    window.addEventListener("DOMContentLoaded", function(evt) {
     var elem = document.getElementById("content");
     var para = document.createElement("p");
-    var text = document.createTextNode("This is just loaded page."); 
+    var text = document.createTextNode("This is just loaded page with vanilla JavaScript."); 
     para.appendChild(text);
     elem.appendChild(para);
    });  
