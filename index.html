@@ -3,15 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>jQuery</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hello jQuery!</h1>
-  <button id="btn">Click Me</button>
+    <!-- <h1>Hello jQuery!</h1>
+  <button id="btn">Click Me</button> -->
+<h1>Hello jQuery!</h1>
+  <div id="content">
 
+
+  </div>
+  
   <script src="jquery.min.js"></script>
   <script>
+    //inserting content with jQuery
+   $(document).ready(function(){
+    $("#content").append("<p>This is just loaded page</p>");
+   });
+
+
+   //inserting content without jQuery
+   window.addEventListener("DomContentLoaded", function(evt){
+    var elem = document.getElementById("content");
+    var para = document.createElement("p");
+    var text = document.createTextNode("This is just loaded page."); 
+    para.appendChild(text);
+    elem.appendChild(para);
+   });  
    
+
   </script>
 </body>
 </html>
